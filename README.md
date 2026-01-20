@@ -32,13 +32,4 @@ A rede social permite que os usuários se conectem com amigos, compartilhem mome
 - **PDO**: Interface PHP para acessar o banco de dados de maneira segura.
 - **Composer**: Gerenciamento de dependências do projeto.
 
-## Requisitos
-
-- **PHP** >= 7.4
-- **MySQL** >= 5.7
-- **Composer** para gerenciar dependências
-- Servidor Apache ou Nginx
-
-## Como Executar o Projeto
-
 Utilizei o XAMPP e fiz alguns ajustes no arquivo PHP.ini
