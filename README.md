@@ -1,6 +1,3 @@
-# Retry saving the README content to a file
-
-readme_content = """
 # Social Network - Projeto Completo
 
 Este projeto é uma rede social completa, inspirada no Facebook, desenvolvida por **Matheus Patricio** como parte do curso **B7Web - PHP Completo**. A aplicação oferece todas as funcionalidades básicas de uma rede social, incluindo sistema de postagens, amigos, curtidas, comentários, e upload de fotos.
@@ -31,5 +28,7 @@ A rede social permite que os usuários se conectem com amigos, compartilhem mome
 - **JavaScript**: Interações no frontend, incluindo validações e atualizações dinâmicas.
 - **PDO**: Interface PHP para acessar o banco de dados de maneira segura.
 - **Composer**: Gerenciamento de dependências do projeto.
+
+## Como executar
 
 Utilizei o XAMPP e fiz alguns ajustes no arquivo PHP.ini
